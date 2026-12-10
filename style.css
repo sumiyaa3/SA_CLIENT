@@ -1,0 +1,398 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background: #101923;
+  --navy: #172536;
+  --blue: #7899b8;
+  --white: #edf1f5;
+  --muted: #9baaba;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--white);
+  font-family: "DM Sans", sans-serif;
+  min-height: 100vh;
+}
+
+.page {
+  width: min(1400px, 100%);
+  margin: 0 auto;
+  padding: 0 7%;
+}
+
+/* HEADER */
+
+.topbar {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #304052;
+}
+
+.logo {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 38px;
+  font-weight: 900;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: -2px;
+}
+
+.logo span {
+  color: var(--blue);
+}
+
+.top-label,
+.contact {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+.contact {
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contact:hover {
+  color: var(--white);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 65px 0;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--blue);
+  margin-bottom: 30px;
+}
+
+/* CAR IMAGE FRAME */
+
+.car-frame {
+  position: relative;
+  width: 100%;
+  max-width: 1050px;
+  height: 490px;
+  overflow: hidden;
+  border: 1px solid #526174;
+  margin: 0 auto;
+  background: var(--navy);
+}
+
+.car-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.car-frame:hover img {
+  transform: scale(1.03);
+}
+
+.car-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(16, 25, 35, 0.85),
+    transparent 65%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 45px;
+  text-align: left;
+}
+
+.car-overlay p {
+  color: var(--blue);
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.car-overlay h1 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(65px, 10vw, 115px);
+  font-weight: 900;
+  line-height: 0.85;
+  letter-spacing: -2px;
+  color: var(--white);
+}
+
+/* CAR DESCRIPTION */
+
+.hero-description {
+  max-width: 600px;
+  margin: 35px auto 0;
+  color: #c0cad4;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.car-details {
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+  margin-top: 35px;
+  padding-top: 22px;
+  border-top: 1px solid #304052;
+  width: 100%;
+  max-width: 650px;
+}
+
+.car-details div {
+  text-align: center;
+}
+
+.car-details span {
+  display: block;
+  color: var(--blue);
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.car-details strong {
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+/* ABOUT */
+
+.about {
+  padding: 85px 0;
+  border-top: 1px solid #304052;
+}
+
+.section-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--blue);
+  margin-bottom: 35px;
+}
+
+.about-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(55px, 6vw, 80px);
+  line-height: 0.9;
+  letter-spacing: -2px;
+}
+
+.about h2 span {
+  color: var(--blue);
+}
+
+.about-text {
+  max-width: 430px;
+  color: #c0cad4;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.about-text p + p {
+  margin-top: 20px;
+}
+
+/* INTERESTS */
+
+.interests-section {
+  padding: 45px 0 85px;
+}
+
+.interests-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.interests-heading h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 38px;
+  letter-spacing: 1px;
+}
+
+.interests-heading span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--blue);
+}
+
+.interests {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #304052;
+  border-bottom: 1px solid #304052;
+}
+
+.interest-item {
+  padding: 30px 25px;
+  border-right: 1px solid #304052;
+}
+
+.interest-item:first-child {
+  padding-left: 0;
+}
+
+.interest-item:last-child {
+  border-right: none;
+}
+
+.interest-item > span {
+  color: var(--blue);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 32px;
+}
+
+.interest-item h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 24px;
+  margin: 10px 0;
+  letter-spacing: 1px;
+}
+
+.interest-item p {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 230px;
+}
+
+/* FOOTER */
+
+.footer {
+  min-height: 70px;
+  border-top: 1px solid #304052;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .page {
+    padding: 0 6%;
+  }
+
+  .topbar {
+    height: 75px;
+  }
+
+  .top-label {
+    display: none;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 65px 0;
+  }
+
+  .car-frame {
+    height: 400px;
+  }
+
+  .car-overlay {
+    padding: 25px;
+  }
+
+  .car-overlay h1 {
+    font-size: clamp(55px, 13vw, 85px);
+  }
+
+  .hero-description {
+    font-size: 12px;
+  }
+
+  .car-details {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .car-details strong {
+    font-size: 9px;
+  }
+
+  .about {
+    padding: 65px 0;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .interests-section {
+    padding: 30px 0 60px;
+  }
+
+  .interests-heading {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .interests-heading h2 {
+    font-size: 32px;
+  }
+
+  .interests {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-item,
+  .interest-item:first-child {
+    padding: 25px 0;
+    border-right: none;
+    border-bottom: 1px solid #304052;
+  }
+
+  .interest-item:last-child {
+    border-bottom: none;
+  }
+
+  .footer {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px 0;
+    font-size: 7px;
+  }
+}
+
